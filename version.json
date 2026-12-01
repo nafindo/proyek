@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "1.8.1",
+  "versionCode": 38,
+  "versionName": "1.8.2",
   "apkUrl": "https://raw.githubusercontent.com/nafindo/proyek/main/Nafindo_Latest.apk",
-  "changelog": "- Perbaikan Total Sinkronisasi Data & Presensi: Mencegah race condition antar tab agar Total Upah, Plafon Budget, Tugas Selesai, Tukang Aktif, dan Keuangan tampil utuh termasuk setelah hapus data APK.\n- Filter Sheet Sistem & Anti Duplikat Request: Menyaring sheet sistem (DENAH_PROYEK, DATA_TIM, DATA_LOG_BONUS) dan mencegah permintaan API ganda saat startup.\n- Perbaikan Tampilan UI & Paginasi: Memperbaiki tombol terpotong di Keuangan & Denah, jarak header tabel Slip Gaji, serta kelancaran scroll muat ulang histori foto.",
-  "fileSizeMb": 12.5,
+  "changelog": "- Audit & Perbaikan Menyeluruh Semua Fungsi Tombol (Admin, Mandor, Tukang).\n- Perbaikan Input Harian Tab 3 (Kasbon, Uang Makan Tunai/Slip & Bonus kini tersimpan penuh ke Sheet).\n- Perbaikan Tarik Makan & Ajukan Kasbon di Portal Mandor (tab Upah & Slip).\n- Sinkronisasi Tab Otomatis di Portal Mandor & Tukang serta pencegahan popup Slip Gaji mendadak.\n- Perbaikan Peta Denah (buka langsung lantai yg dipilih), Edit Kontrak Borongan, Konfirmasi Hapus Tugas & Batal Lelang, Isolasi Cache Saat Pindah Proyek, & Akurasi PIN Admin.\n- Perbaikan Paginasi Histori Foto (Api.gs limit/offset) & area klik seluruh Dropdown/Kalender.",
+  "fileSizeMb": 11.87,
   "forceUpdate": false
 }
