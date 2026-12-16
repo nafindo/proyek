@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.8.4",
+  "versionCode": 41,
+  "versionName": "1.8.5",
   "apkUrl": "https://raw.githubusercontent.com/nafindo/proyek/main/Nafindo_Latest.apk",
   "changelog": "- Riwayat tarif gaji pekerja berdasarkan tanggal berlaku (kenaikan/penurunan gaji mulai hari ini tidak mengubah gaji lama).\n- Perbaikan sisa kasbon Rp 1 akibat pembulatan desimal.\n- Urutan rincian slip gaji diurutkan berdasarkan tanggal & nominal bonus dipisah di kolom/badge tersendiri.",
   "fileSizeMb": 11.87,
